@@ -1,0 +1,324 @@
+header{
+    background-color: black;
+    text-align: center;
+    align-items: center;
+}
+h2{
+    font-size: 30px;
+    margin-top: 190px;
+    color: white;
+    margin-left: 10px;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+}
+h1{
+    font-weight: bold;
+    font-size: 60px;
+    color: white;
+    margin-left: 10px;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+}
+.buttom_text button{
+    padding-bottom: 20px;
+    padding: 30px 40px;
+    flex: 1;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    gap: 20px;
+    border-radius: 10px;
+    background-color: rgb(255, 213, 0);
+    color: black;
+    margin: 10px;
+    margin-left: 10px;
+    border: 2px solid white;
+}
+body{
+    background-color: #000;
+}
+h3{
+ color: white;
+ text-align: center;
+ font-family: 'Oswald', sans-serif;
+ margin-top: 90px;
+}
+/* چیدمان کلی کارت ها کنار هم */
+.car-cards {
+    display: flex;
+    gap: 30px;
+    padding: 50px 60px;
+    flex-wrap: wrap; /* در صفحه های کوچک می روند خط بعد */
+}
+
+/* ظاهر خود کارت */
+.card {
+    background-color: #1a1a1a; /* خاکستری تیره */
+    border: 1px solid #333;
+    width: 300px;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    cursor: pointer;
+}
+
+/* افکت وقتی ماوس روی کارت میره */
+.card:hover {
+    transform: translateY(-8px); /* کارت کمی بالا میاد */
+    border-color: #f9c300; /* حاشیه زرد می‌شه */
+}
+
+/* عکس ماشین */
+.card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /* عکس بدون کشیدگی کل کادر رو پر می‌کنه */
+    display: block;
+}
+
+/* بخش متن های داخل کارت */
+.card-content {
+    padding: 20px;
+}
+
+/* اسم ماشین */
+.card-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 24px;
+    color: #fff;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+/* زیرنویس (مدل / سال) */
+.card-subtitle {
+    font-size: 13px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+/* مشخصات فنی */
+.card-specs {
+    font-size: 14px;
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+/* دکمه داخل کارت */
+.card-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f9c300;
+    color: #000;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background-color: #fff;
+}
+.our_cars h2{
+    color: rgb(0, 0, 0);
+    font-family: 'Oswald', sans-serif;
+    text-align: center;
+    background-color: #f9c300;
+    padding: 10px;
+    
+
+}
+/* ===== فوتر کامل و تمام عرض ===== */
+.footer {
+    width: 100%;
+    background-color: #111;
+    border-top: 3px solid #f9c300;
+    margin-top: 80px;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 100%;
+    padding: 60px 60px 20px 60px;
+    box-sizing: border-box;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #333;
+    width: 100%;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-col h4 {
+    color: #f9c300;
+    font-size: 18px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.footer-col p,
+.footer-col a {
+    color: #ccc;
+    font-size: 14px;
+    text-decoration: none;
+    font-family: sans-serif;
+    transition: color 0.3s;
+}
+
+.footer-col a:hover {
+    color: #f9c300;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    color: #777;
+    font-size: 13px;
+    font-family: sans-serif;
+    width: 100%;
+}
+/* =========================================
+   ریسپانسیو برای تبلت (عرض کمتر از 1024px)
+   ========================================= */
+@media (max-width: 1024px) {
+    h1 {
+        font-size: 48px;
+    }
+
+    h2 {
+        font-size: 26px;
+        margin-top: 120px;
+    }
+
+    .car-cards {
+        padding: 40px 30px;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .card {
+        width: 45%; /* دو کارت در هر ردیف */
+    }
+
+    .footer-container {
+        padding: 40px 30px 20px 30px;
+    }
+}
+
+/* =========================================
+   ریسپانسیو برای موبایل (عرض کمتر از 768px)
+   ========================================= */
+@media (max-width: 768px) {
+    header img {
+        width: 60px; /* کوچک کردن لوگو در موبایل */
+    }
+
+    h2 {
+        font-size: 22px;
+        margin-top: 60px;
+        margin-left: 15px;
+    }
+
+    h1 {
+        font-size: 34px;
+        margin-left: 15px;
+    }
+
+    .buttom_text {
+        display: flex;
+        flex-direction: column;
+        padding: 0 15px;
+    }
+
+    .buttom_text button {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px;
+        font-size: 14px;
+    }
+
+    h3 {
+        font-size: 14px;
+        margin-top: 50px;
+        padding: 0 15px;
+        line-height: 1.6;
+    }
+
+    .our_cars h2 {
+        font-size: 22px;
+        margin-top: 50px;
+        margin-left: 0;
+    }
+
+    .car-cards {
+        padding: 30px 15px;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .card {
+        width: 100%; /* تک ستونه در موبایل */
+    }
+
+    .card-title {
+        font-size: 22px;
+    }
+
+    /* فوتر موبایل */
+    .footer-container {
+        padding: 30px 20px 15px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-col h4 {
+        font-size: 16px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   موبایل خیلی کوچک (عرض کمتر از 480px)
+   ========================================= */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card-img {
+        height: 150px;
+    }
+}
